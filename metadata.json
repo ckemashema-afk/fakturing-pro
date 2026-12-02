@@ -1,0 +1,6 @@
+{
+  "name": "FakturaPro",
+  "description": "Sodobna Windows aplikacija za izdelavo ponudb, predračunov in računov po slovenski zakonodaji (s.p.) s plačilno kodo UPN QR in samodejnim PDF izvozom.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
